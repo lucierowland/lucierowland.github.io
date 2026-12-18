@@ -2,7 +2,7 @@
 layout: page
 title: Advice
 permalink: /tips/
-description: In progress! If you have any questions in the meantime, please feel free to email me at lrowland@strw.leidenuniv.nl.
+description: In progress! If you have any questions in the meantime, please feel free to email me at lucie.rowland@eso.org.
 nav: true
 nav_order: 6
 display_categories: [work, fun]
