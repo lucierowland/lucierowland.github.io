@@ -43,7 +43,7 @@ Hello, and welcome to my website! I’m Lucie Rowland, an astronomer and Researc
 
 I grew up in London, before going to Durham University for a Master's degree in Physics & Astronomy (2018-2022). I then moved to the Netherlands to obtain a PhD at Leiden University (2022-2026), where I recently graduated *cum laude*.
 
-Alongside my research, I am always keen to give public talks or write [science communication pieces](/outreach/). I am also more than happy to share my experiences in academia and offer advice to aspiring astronomers, so please feel free to [get in touch](/contact/)!
+Alongside my research, I am always keen to give public talks or write [science communication pieces](/Public_outreach/). I am also more than happy to share my experiences in academia and offer advice to aspiring astronomers, so please feel free to [get in touch](/contact/)!
 
 
 
