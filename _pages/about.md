@@ -2,7 +2,7 @@
 layout: about 
 title: About
 permalink: /
-subtitle: ESO Fellow #<a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: ESO Research Fellow | PhD in Astrophysics #<a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
 
 profile:
   align: right
@@ -37,13 +37,13 @@ social: true # includes social icons at the bottom of the page
 
 
 ---
-Hello, and welcome to my website! I’m Lucie Rowland, an astronomer studying galaxy formation and evolution, ranging from nearby dwarf galaxies to massive, distant galaxies in the early Universe. My work involves leveraging data from cutting-edge observatories like the James Webb Space Telescope (**JWST**) and the Atacama Large Millimeter/submillimeter Array (**ALMA**) to explore how stars form and shape their environments.
+Hello, and welcome to my website! I’m Lucie Rowland, an astronomer and Research Fellow at the European Southern Observatory (ESO) in Garching, Germany.
 
-I have recently completed my PhD at Leiden University in the Netherlands, and from November 2026 I will be an **ESO Fellow** based in Munich, Germany. 
+<a href="/research/">My research</a> takes me back to the first billion years of cosmic time, when the earliest galaxies in the Universe were just beginning to form and evolve. Using some of the world's most powerful telescopes, including the James Webb Space Telescope (JWST) and the Atacama Large Millimeter/sub-millimeter Array (ALMA), I study light that has travelled for more than 13 billion years to reach us, exploring how the earliest galaxies formed their stars, built up their chemical elements and dust, and evolved into the galaxies we see around us today.
 
-Alongisde my research, I’m also passionate about **public outreach** and **science communication**. I enjoy sharing my experiences in academia, offering advice to aspiring PhD students, and writing about the latest developments in astronomy in an accessible way.
+I grew up in London, before going to Durham University for a Master's degree in Physics & Astronomy (2018-2022). I then moved to the Netherlands to obtain a PhD at Leiden University (2022-2026), where I recently graduated cum laude.
 
-Feel free to explore my site to learn more about my work, check out my recent publications, read my science communication pieces, and discover tips for aspiring astronomers.
+Alongside my research, I am always keen to give public talks or write <a href="/outreach/">science communication pieces. I am also more than happy to share my experiences in academia and offer advice to aspiring astronomers, so please feel free to <a href="/contact/">get in touch</a>!
 
 
 
