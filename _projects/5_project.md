@@ -2,7 +2,7 @@
 layout: page
 title: A Multi-wavelength View of REBELS-25
 description: Submitted to MNRAS 
-importance: 4
+importance: 5
 category: The Distant Giants
 giscus_comments: false
 related_publications: true
