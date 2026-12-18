@@ -39,11 +39,11 @@ social: true # includes social icons at the bottom of the page
 ---
 Hello, and welcome to my website! I’m Lucie Rowland, an astronomer and Research Fellow at the European Southern Observatory (ESO) in Garching, Germany.
 
-<a href="/research/">My research</a> takes me back to the first billion years of cosmic time, when the earliest galaxies in the Universe were just beginning to form and evolve. Using some of the world's most powerful telescopes, including the James Webb Space Telescope (JWST) and the Atacama Large Millimeter/sub-millimeter Array (ALMA), I study light that has travelled for more than 13 billion years to reach us, exploring how the earliest galaxies formed their stars, built up their chemical elements and dust, and evolved into the galaxies we see around us today.
+[My research](/research/) takes me back to the first billion years of cosmic time, when the earliest galaxies in the Universe were just beginning to form and evolve. Using some of the world's most powerful telescopes, including the James Webb Space Telescope (JWST) and the Atacama Large Millimeter/sub-millimeter Array (ALMA), I study light that has travelled for more than 13 billion years to reach us, exploring how the earliest galaxies formed their stars, built up their chemical elements and dust, and evolved into the galaxies we see around us today.
 
 I grew up in London, before going to Durham University for a Master's degree in Physics & Astronomy (2018-2022). I then moved to the Netherlands to obtain a PhD at Leiden University (2022-2026), where I recently graduated cum laude.
 
-Alongside my research, I am always keen to give public talks or write <a href="/outreach/">science communication pieces. I am also more than happy to share my experiences in academia and offer advice to aspiring astronomers, so please feel free to <a href="/contact/">get in touch</a>!
+Alongside my research, I am always keen to give public talks or write [science communication pieces](/outreach/). I am also more than happy to share my experiences in academia and offer advice to aspiring astronomers, so please feel free to [get in touch](/contact/)!
 
 
 
