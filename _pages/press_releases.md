@@ -2,7 +2,7 @@
 layout: page
 title: News 
 permalink: /press_releases/
-description: Milestones from my PhD — from discovering the most distant confirmed rotating disc galaxy to spotting oxygen in the early Universe, and joining a new ALMA programme to probe the first galaxies.
+description: Some of the latest news from my research, from new discoveries to exciting opportunities to observe the early Universe.
 nav: true
 nav_order: 4
 display_categories: false
@@ -60,4 +60,16 @@ I’m a **member of the PHOENIX collaboration**, a newly awarded 113 hour **ALMA
 I’m PI of 'WEAVE-ing the Chemical Story of Local Dwarf Starbursts', a project awarded observing time with the WEAVE LIFU spectrograph on the 4.2m William Herschel Telescope. The program maps the spatial distribution of chemical elements in nearby dwarf starburst galaxies, which serve as accessible analogues to the rapidly growing galaxies observed at high redshift with JWST. Our goal is to understand how galaxies enrich themselves with metals, and how those metals are distributed through the interstellar medium.
 
 **See the NWO announcement [here](https://www.nwo.nl/en/news/observing-time-on-the-isaac-newton-group-of-telescopes-five-grants-new-open-call-and-new-instruments-available-soon)**
+
+---
+
+## 13 March 2026 — Two successful JWST Cycle 5 proposals!
+
+I'm very excited to have been awarded over 20 hours of observing time with the James Webb Space Telescope (JWST) as PI of two programmes in Cycle 5. Both projects aim to understand how galaxies in the early Universe became so chemically enriched in such a short amount of time.
+
+- **[Pushing the Dust Frontier: Characterisation of the Most Distant Dusty Galaxy](https://www.stsci.edu/jwst-program-info/program/?program=10141&pi=1)** — We will use JWST to investigate the properties of an exceptionally distant dusty galaxy, exploring how early galaxies were able to build up substantial amounts of dust.
+
+- **[Confirming surprisingly high metallicities in galaxies in the Epoch of Reionization](https://www.stsci.edu/jwst-program-info/program/?program=10455&pi=1)** — Following on from my work on the REBELS galaxies, we will obtain deeper JWST spectra to measure the abundance of heavy elements in some of these surprisingly chemically enriched galaxies.
+
+Both programmes will use the NIRSpec integral field spectrograph, complementing our existing observations with JWST and ALMA.
 
