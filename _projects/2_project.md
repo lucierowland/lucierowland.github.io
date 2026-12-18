@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Evidence for Metal-Rich Massive Galaxies in the First Billion Years
-description: Published in MNRAS
+description: Published in MNRAS, {% cite rowland_2025 %}
 img: assets/img/HRlogo_txt.png
 importance: 2
 category: The Distant Giants
