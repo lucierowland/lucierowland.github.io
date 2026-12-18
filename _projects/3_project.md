@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Disovery of a Dynamically Cold Disc Galaxy at z=7.31
+title: Disovery of a Dynamically Cold Disc Galaxy in the Early Universe
 description: Published in MNRAS
 img: assets/img/eso2415b.png
 importance: 1
@@ -9,9 +9,7 @@ giscus_comments: false
 related_publications: true
 ---
 
-
-In this work, we present high-resolution ALMA observations of REBELS-25, which we identify as the most distant confirmed rotating disc galaxy observed to date. This discovery challenges the prevailing expectation that early galaxies, formed in the aftermath of the Big Bang, would be irregular and turbulent, shaped by frequent mergers and rapid accretion. Instead, REBELS-25 exhibits a well-ordered, thin rotating disc, similar to nearby spiral galaxies like the Milky Way.
-
+Using high-resolution ALMA observations of [CII] emission and dust continuum, we discovered a remarkably well-ordered rotating disc galaxy, REBELS-25, at a redshift of z = 7.31, just 700 million years after the Big Bang. By modelling the gas kinematics, we found that the galaxy exhibits a high degree of ordered rotation and surprisingly little turbulence, with properties comparable to dynamically settled disc galaxies in the local Universe. This discovery challenges our understanding of how rapidly galaxies can assemble and develop ordered rotating structures in the early Universe.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -25,8 +23,7 @@ In this work, we present high-resolution ALMA observations of REBELS-25, which w
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/REBELS_25_maps_azim_lucie.pdf" title="REBELS-25_velocity_maps" class="img-fluid rounded z-depth-1" %}
-    
+        {% include figure.liquid loading="eager" path="assets/img/REBELS_25_maps_azim_lucie.png" title="REBELS-25_velocity_maps" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 <div class="caption">
