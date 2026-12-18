@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Stellar Feedback in Nearby Dwarf Galaxies
-description: Published in A&A, {% cite rowland_2024 %} 
+description: Published in A&A
 img: assets/img/Figure2.png
 importance: 3
 category: The Local Dwarves
